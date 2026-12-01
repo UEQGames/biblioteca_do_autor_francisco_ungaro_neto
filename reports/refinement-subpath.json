@@ -1,0 +1,175 @@
+{
+  "routes": [
+    {
+      "route": "/404.html",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/en/about/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/en/books/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/en/books/root-of-flesh/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/en/books/the-little-foxs-mystery/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/en/books/throne-among-lies/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/en/contact/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/en/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/pt-br/contato/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/pt-br/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/pt-br/livros/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/pt-br/livros/o-misterio-do-raposinho/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/pt-br/livros/raiz-da-carne/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/pt-br/livros/trono-entre-mentiras/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/pt-br/sobre/",
+      "width": 390,
+      "passed": true
+    },
+    {
+      "route": "/404.html",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/en/about/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/en/books/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/en/books/root-of-flesh/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/en/books/the-little-foxs-mystery/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/en/books/throne-among-lies/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/en/contact/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/en/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/pt-br/contato/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/pt-br/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/pt-br/livros/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/pt-br/livros/o-misterio-do-raposinho/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/pt-br/livros/raiz-da-carne/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/pt-br/livros/trono-entre-mentiras/",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "route": "/pt-br/sobre/",
+      "width": 1440,
+      "passed": true
+    }
+  ],
+  "themes": [
+    "root",
+    "throne",
+    "fox"
+  ],
+  "checks": [
+    "Cenário fixo e sem vazio após o rodapé em todas as rotas",
+    "Troca manual e transição dos três temas",
+    "Fallback sem JavaScript e sem IntersectionObserver"
+  ],
+  "status": "passed"
+}

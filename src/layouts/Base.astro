@@ -11,6 +11,7 @@ import '@fontsource/bree-serif/latin-400.css';
 import '../styles/global.css';
 import '../styles/illustrated.css';
 import '../styles/readability.css';
+import '../styles/refinement.css';
 import { ui, extra, home, route, base, asset, author, type Lang } from '../content/library';
 import Mark from '../components/Mark.astro';
 import Icon from '../components/Icon.astro';
@@ -57,5 +58,20 @@ const enPath = l === 'en' ? Astro.url.pathname : alternate;
     </div></header>
     <main id="main"><slot /></main>
     <footer class="site-footer"><div><a href={home(l)}>{author}</a><p>{t.tagline}</p></div><small>{e.rights}</small><div class="footer-languages"><a href={entry ? home('pt') : ptPath || home('pt')} lang="pt-BR" data-footer-lang="pt">Português</a><span aria-hidden="true">/</span><a href={entry ? home('en') : enPath || home('en')} lang="en" data-footer-lang="en">English</a></div></footer>
+    <script>
+      // Progressive enhancement: sections remain readable without JS or an observer.
+      const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      if (!motion.matches && 'IntersectionObserver' in window) {
+        const reveal = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('section-arrived');
+            reveal.unobserve(entry.target);
+          });
+        }, { threshold: 0.08 });
+        document.querySelectorAll('.catalog-section,.author-strip,.samples-section,.purchase-section,.other-books').forEach(section => reveal.observe(section));
+        motion.addEventListener?.('change', event => { if (event.matches) reveal.disconnect(); });
+      }
+    </script>
   </body>
 </html>

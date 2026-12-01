@@ -1,0 +1,179 @@
+/* V2 refinement: the scene belongs to the viewport; only the content scrolls. */
+body {
+  position:relative;
+  isolation:isolate;
+  min-height:100vh;
+  min-height:100svh;
+  display:flex;
+  flex-direction:column;
+}
+body>main { flex:1 0 auto; min-width:0; }
+body>.site-header, body>main, body>.site-footer { position:relative; z-index:1; }
+body>.site-header, body>.site-footer { flex-shrink:0; }
+body>.scenery {
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100vh;
+  /* A stable mobile viewport avoids rescaling the artwork as browser bars hide. */
+  height:100lvh;
+  z-index:0;
+  overflow:hidden;
+  pointer-events:none;
+  background:var(--bg);
+}
+body .scenery .scene {
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  transition:opacity .65s ease;
+}
+/* Keep both layers painted during a manual theme crossfade. */
+body .scene-root { background-image:var(--scene-root); }
+body .scene-throne { background-image:var(--scene-throne); }
+body .scene-fox { background-image:var(--scene-fox); }
+body .scenery .scene:after {
+  background:linear-gradient(180deg,#00000014,#00000008 50%,#00000035);
+}
+body .scenery .scene-library {
+  background:radial-gradient(ellipse at 50% 25%,#35404a80,transparent 65%),linear-gradient(180deg,#101b25,#0c151e);
+}
+.scenery .library-shelves { height:100%; }
+
+/* Flexible main fills short pages. Footer margins never create trailing space. */
+body>.site-footer {
+  margin:0 auto;
+  background:#0b1422f5;
+  border-color:var(--line);
+  border-bottom:0;
+}
+body.theme-root>.site-footer { background:#20120ef5; }
+body.theme-fox>.site-footer { background:#15321ff7; }
+body.theme-library>.site-footer { background:#101b25f7; }
+.site-footer .footer-languages a { font-size:.875rem; }
+
+/* A shorter introduction gives the manual showcase the first screen. */
+.home-intro {
+  width:min(960px,calc(100% - 64px));
+  margin:18px auto;
+  padding:16px 26px 12px;
+}
+.home-intro h1 { font-size:clamp(1.8rem,2.75vw,2.6rem); margin-top:8px; }
+.home-intro .ornament { margin-top:8px; height:20px; }
+.featured .slide { grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr); gap:30px; padding:18px 42px 24px; }
+.featured .hero-cover { width:300px; max-width:85%; }
+.featured .hero-short { font-size:1.05rem; line-height:1.65; }
+.featured .outbound-note { font-size:.875rem; }
+.carousel-topline {
+  margin:14px 20px 0;
+  padding:8px 14px;
+  border-radius:8px;
+  background:var(--surface);
+}
+.author-strip {
+  background:#0b1422f5;
+  border:1px solid var(--line);
+  border-radius:var(--edge);
+}
+body.theme-root .author-strip { background:#24130ff5; }
+body.theme-fox .author-strip { background:#15321ff7; }
+.book-card .card-copy { position:relative; min-width:0; }
+.book-card .card-hook { line-height:1.45; }
+.catalog-section>.section-heading,
+.other-books>.section-heading,
+.samples-section>.section-heading {
+  padding:24px 28px;
+  background:#0b1422f5;
+  border:1px solid var(--line);
+  border-radius:18px 5px;
+}
+body.theme-root .catalog-section>.section-heading,
+body.theme-root .other-books>.section-heading,
+body.theme-root .samples-section>.section-heading { background:#24130ff5; }
+body.theme-fox .catalog-section>.section-heading,
+body.theme-fox .other-books>.section-heading,
+body.theme-fox .samples-section>.section-heading { background:#15321ff7; }
+
+/* The samples and purchase invitation stay within each illustrated universe. */
+.illustrated-book .samples-section { padding:28px 0 24px; }
+.samples-section>.section-heading { max-width:1040px; margin:0 auto 24px; }
+.samples-section .section-heading h2 { line-height:1.2; }
+.excerpt-card { border-color:var(--line); }
+.theme-root .excerpt-card { background:linear-gradient(135deg,#341d16,#1b0e0c); }
+.theme-throne .excerpt-card { background:linear-gradient(135deg,#182c47,#081421); }
+.excerpt-card summary { min-height:100px; }
+.excerpt-content { padding:32px clamp(22px,4vw,48px); }
+.excerpt-content p { font-size:1.125rem; line-height:1.8; }
+.sample-credit,
+.sample-download>p {
+  display:table;
+  padding:10px 18px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:var(--surface);
+}
+.illustrated-book .purchase-section {
+  margin-top:16px;
+  margin-bottom:32px;
+  padding:30px 26px 34px;
+  background:#0b1422f5;
+  border:1px solid var(--line);
+  border-radius:var(--edge);
+}
+.theme-root .illustrated-book .purchase-section { background:#24130ff5; }
+.theme-fox .illustrated-book .purchase-section { background:#15321ff7; }
+.illustrated-book .purchase-section .ornament { margin-top:0; }
+.illustrated-book .other-books { padding-bottom:32px; }
+.illustrated-book .outbound-note { font-size:.875rem; }
+.parchment-panel { padding-top:36px; padding-bottom:38px; }
+.illustrated-book .expect-panel { padding-top:36px; padding-bottom:38px; }
+.decorative-frame { z-index:0; }
+.parchment-panel>*:not(.decorative-frame) { position:relative; z-index:1; }
+.story-art blockquote { background:#21100ee8; border-radius:12px; padding:12px; }
+
+/* Discrete, event-driven movement only. No scroll handlers or parallax layers. */
+.book-card { transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease; }
+.round-button,.language-switch,.excerpt-toggle { transition:transform .2s ease,background-color .2s ease; }
+.book-card:focus-within { border-color:var(--accent); box-shadow:0 0 0 2px var(--accent); }
+.button:active,.round-button:active { transform:translateY(1px); }
+@media(hover:hover) and (pointer:fine) {
+  .book-card:hover { transform:translateY(-4px); border-color:var(--accent); }
+  .round-button:hover { transform:translateY(-2px); }
+}
+@keyframes section-arrival { from { opacity:.65; transform:translateY(10px); } to { opacity:1; transform:none; } }
+.section-arrived { animation:section-arrival .4s ease-out both; }
+
+@media(min-width:1001px) {
+  .catalog-section .book-card { gap:24px; }
+  .catalog-section .book-cover { width:140px; }
+}
+@media(max-width:1000px) {
+  .featured .slide { gap:22px; padding:22px 26px; }
+  .featured .hero-cover { width:260px; }
+}
+@media(max-width:700px) {
+  body .scene-root { background-image:var(--scene-root-mobile); }
+  body .scene-throne { background-image:var(--scene-throne-mobile); }
+  body .scene-fox { background-image:var(--scene-fox-mobile); }
+  .home-intro { width:calc(100% - 32px); margin:16px auto; padding:16px 18px 12px; }
+  .home-intro h1 { font-size:1.85rem; }
+  .featured .slide { grid-template-columns:1fr; padding:20px 18px; gap:20px; }
+  .featured .hero-cover { width:220px; max-width:62vw; }
+  .featured .hero-copy h2 { font-size:clamp(1.9rem,8.5vw,2.5rem); }
+  .featured .hero-short { font-size:1rem; }
+  .catalog-section>.section-heading,.other-books>.section-heading,.samples-section>.section-heading { padding:22px 17px; }
+  .excerpt-card summary { min-height:92px; }
+  .excerpt-content p { font-size:1rem; line-height:1.75; }
+  .illustrated-book .purchase-section { padding:26px 20px 30px; }
+  .illustrated-book .purchase-section h2 { font-size:1.8rem; line-height:1.2; }
+  .sample-credit { display:block; }
+}
+/* Older engines retain a full document scene if fixed layers are unsupported. */
+@supports not (position:fixed) {
+  body>.scenery { position:absolute; height:100%; }
+  body .scenery .scene { background-repeat:repeat-y; background-size:100% auto; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .section-arrived { animation:none; }
+  .book-card:hover,.round-button:hover,.button:active { transform:none; }
+}
