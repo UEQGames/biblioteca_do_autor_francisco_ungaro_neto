@@ -11,7 +11,7 @@ const samples = JSON.parse(await readFile('src/content/amostras_autorizadas.json
 const sampleManifest = JSON.parse(await readFile('src/content/amostras-manifesto.json', 'utf8'));
 const profile = JSON.parse(await readFile('src/content/autor.json', 'utf8'));
 async function walk(dir) { return (await Promise.all((await readdir(dir)).map(async name => { const p = join(dir, name); return (await stat(p)).isDirectory() ? walk(p) : [p]; }))).flat(); }
-const files = await walk(root); const html = files.filter(f => f.endsWith('.html'));
+const files = await walk(root); const html = files.filter(f => f.endsWith('.html') && !/^google[a-zA-Z0-9_-]+\.html$/.test(f.split(/[\\/]/).pop()));
 assert.equal(html.length, 16, '16 páginas HTML esperadas');
 assert.ok(!files.some(f => /FONTES_PRIVADAS|MANIFESTO_SHA256|source\.png/i.test(f)), 'Build sem materiais privados ou fontes de imagem');
 const allowedPdfs = new Map(sampleManifest.pdfs.map(pdf => [join(root,pdf.path),pdf]));
