@@ -1,0 +1,127 @@
+{
+  "checkedAt": "2026-12-01T23:02:42.058Z",
+  "environment": "Edge headless local, cold cache, mobile 4× CPU / 1.6 Mbps / 150ms latency; desktop unthrottled",
+  "limitations": "Amostras de laboratório, uma execução por rota e largura. Não são dados CrUX nem certificam Core Web Vitals reais ou INP.",
+  "samples": [
+    {
+      "route": "/pt-br/",
+      "width": 390,
+      "lcpMs": 3824,
+      "cls": 0.0018,
+      "sceneDownloads": [
+        {
+          "url": "http://127.0.0.1:4322/biblioteca_do_autor_francisco_ungaro_neto/assets/art/root-v2-800.webp",
+          "bytes": 171138
+        }
+      ],
+      "transferredBytes": 551292,
+      "interactionRoundTripMs": 364,
+      "eventDurationsMs": []
+    },
+    {
+      "route": "/pt-br/livros/raiz-da-carne/",
+      "width": 390,
+      "lcpMs": 2776,
+      "cls": 0.0008,
+      "sceneDownloads": [
+        {
+          "url": "http://127.0.0.1:4322/biblioteca_do_autor_francisco_ungaro_neto/assets/art/root-v2-800.webp",
+          "bytes": 171138
+        }
+      ],
+      "transferredBytes": 658718,
+      "interactionRoundTripMs": 144,
+      "eventDurationsMs": []
+    },
+    {
+      "route": "/pt-br/livros/trono-entre-mentiras/",
+      "width": 390,
+      "lcpMs": 2272,
+      "cls": 0.0013,
+      "sceneDownloads": [
+        {
+          "url": "http://127.0.0.1:4322/biblioteca_do_autor_francisco_ungaro_neto/assets/art/throne-v2-800.webp",
+          "bytes": 191374
+        }
+      ],
+      "transferredBytes": 646928,
+      "interactionRoundTripMs": 137,
+      "eventDurationsMs": []
+    },
+    {
+      "route": "/pt-br/livros/o-misterio-do-raposinho/",
+      "width": 390,
+      "lcpMs": 2640,
+      "cls": 0.0019,
+      "sceneDownloads": [
+        {
+          "url": "http://127.0.0.1:4322/biblioteca_do_autor_francisco_ungaro_neto/assets/art/fox-v2-800.webp",
+          "bytes": 287302
+        }
+      ],
+      "transferredBytes": 771960,
+      "interactionRoundTripMs": 190,
+      "eventDurationsMs": []
+    },
+    {
+      "route": "/pt-br/",
+      "width": 1440,
+      "lcpMs": 396,
+      "cls": 0.0019,
+      "sceneDownloads": [
+        {
+          "url": "http://127.0.0.1:4322/biblioteca_do_autor_francisco_ungaro_neto/assets/art/root-v2-1600.webp",
+          "bytes": 432124
+        }
+      ],
+      "transferredBytes": 953746,
+      "interactionRoundTripMs": 93,
+      "eventDurationsMs": []
+    },
+    {
+      "route": "/pt-br/livros/raiz-da-carne/",
+      "width": 1440,
+      "lcpMs": 472,
+      "cls": 0.0009,
+      "sceneDownloads": [
+        {
+          "url": "http://127.0.0.1:4322/biblioteca_do_autor_francisco_ungaro_neto/assets/art/root-v2-1600.webp",
+          "bytes": 432124
+        }
+      ],
+      "transferredBytes": 919704,
+      "interactionRoundTripMs": 47,
+      "eventDurationsMs": []
+    },
+    {
+      "route": "/pt-br/livros/trono-entre-mentiras/",
+      "width": 1440,
+      "lcpMs": 332,
+      "cls": 0.0023,
+      "sceneDownloads": [
+        {
+          "url": "http://127.0.0.1:4322/biblioteca_do_autor_francisco_ungaro_neto/assets/art/throne-v2-1600.webp",
+          "bytes": 459832
+        }
+      ],
+      "transferredBytes": 1045922,
+      "interactionRoundTripMs": 55,
+      "eventDurationsMs": []
+    },
+    {
+      "route": "/pt-br/livros/o-misterio-do-raposinho/",
+      "width": 1440,
+      "lcpMs": 364,
+      "cls": 0.0018,
+      "sceneDownloads": [
+        {
+          "url": "http://127.0.0.1:4322/biblioteca_do_autor_francisco_ungaro_neto/assets/art/fox-v2-1600.webp",
+          "bytes": 622020
+        }
+      ],
+      "transferredBytes": 1333990,
+      "interactionRoundTripMs": 64,
+      "eventDurationsMs": []
+    }
+  ]
+}

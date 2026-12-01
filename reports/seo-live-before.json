@@ -1,0 +1,187 @@
+{
+  "checkedAt": "2026-12-01T22:57:24.886Z",
+  "origin": "https://ueqgames.github.io",
+  "base": "/biblioteca_do_autor_francisco_ungaro_neto",
+  "mode": "published-snapshot",
+  "pages": [
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/404.html",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/404.html",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/404/",
+      "robots": "noindex,follow"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/about/",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/about/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/about/"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/root-of-flesh/",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/root-of-flesh/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/root-of-flesh/"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/the-little-foxs-mystery/",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/the-little-foxs-mystery/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/the-little-foxs-mystery/"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/throne-among-lies/",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/throne-among-lies/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/throne-among-lies/"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/contact/",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/contact/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/contact/"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/contato/",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/contato/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/contato/"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/o-misterio-do-raposinho/",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/o-misterio-do-raposinho/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/o-misterio-do-raposinho/"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/raiz-da-carne/",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/raiz-da-carne/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/raiz-da-carne/"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/trono-entre-mentiras/",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/trono-entre-mentiras/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/trono-entre-mentiras/"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/sobre/",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/sobre/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/sobre/"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/sitemap-index.xml",
+      "status": 404,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/sitemap-index.xml",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/404/",
+      "robots": "noindex,follow"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/sitemap.xml",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/sitemap.xml",
+      "xRobotsTag": null
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/robots.txt",
+      "status": 200,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/robots.txt",
+      "xRobotsTag": null
+    },
+    {
+      "url": "https://ueqgames.github.io/robots.txt",
+      "status": 404,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/robots.txt",
+      "xRobotsTag": null
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/nao-existe-auditoria-seo/",
+      "status": 404,
+      "redirected": false,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/nao-existe-auditoria-seo/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/404/",
+      "robots": "noindex,follow"
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br",
+      "status": 200,
+      "redirected": true,
+      "finalURL": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/",
+      "xRobotsTag": null,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/"
+    }
+  ],
+  "checks": [],
+  "warnings": [],
+  "note": "Snapshot da versão já publicada; não representa as correções locais e não confirma indexação."
+}

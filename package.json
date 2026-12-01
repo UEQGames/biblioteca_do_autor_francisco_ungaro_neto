@@ -8,6 +8,9 @@
     "build": "node scripts/astro.mjs build && node scripts/verify-build.mjs",
     "preview": "node scripts/astro.mjs preview --host 127.0.0.1",
     "assets": "node scripts/prepare-assets.mjs",
+    "assets:social": "node scripts/prepare-social.mjs",
+    "assets:cards": "node scripts/prepare-cards.mjs",
+    "check:seo": "node scripts/check-seo.mjs",
     "check": "node scripts/verify-build.mjs",
     "test:browser": "node scripts/browser-check.mjs"
   },

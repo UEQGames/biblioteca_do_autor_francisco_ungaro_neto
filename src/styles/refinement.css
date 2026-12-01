@@ -29,9 +29,9 @@ body .scenery .scene {
   transition:opacity .65s ease;
 }
 /* Keep both layers painted during a manual theme crossfade. */
-body .scene-root { background-image:var(--scene-root); }
-body .scene-throne { background-image:var(--scene-throne); }
-body .scene-fox { background-image:var(--scene-fox); }
+body.theme-root .scene-root, body .scene-root[data-prepared] { background-image:var(--scene-root); }
+body.theme-throne .scene-throne, body .scene-throne[data-prepared] { background-image:var(--scene-throne); }
+body.theme-fox .scene-fox, body .scene-fox[data-prepared] { background-image:var(--scene-fox); }
 body .scenery .scene:after {
   background:linear-gradient(180deg,#00000014,#00000008 50%,#00000035);
 }
@@ -152,9 +152,9 @@ body.theme-fox .samples-section>.section-heading { background:#15321ff7; }
   .featured .hero-cover { width:260px; }
 }
 @media(max-width:700px) {
-  body .scene-root { background-image:var(--scene-root-mobile); }
-  body .scene-throne { background-image:var(--scene-throne-mobile); }
-  body .scene-fox { background-image:var(--scene-fox-mobile); }
+  body.theme-root .scene-root, body .scene-root[data-prepared] { background-image:var(--scene-root-mobile); }
+  body.theme-throne .scene-throne, body .scene-throne[data-prepared] { background-image:var(--scene-throne-mobile); }
+  body.theme-fox .scene-fox, body .scene-fox[data-prepared] { background-image:var(--scene-fox-mobile); }
   .home-intro { width:calc(100% - 32px); margin:16px auto; padding:16px 18px 12px; }
   .home-intro h1 { font-size:1.85rem; }
   .featured .slide { grid-template-columns:1fr; padding:20px 18px; gap:20px; }

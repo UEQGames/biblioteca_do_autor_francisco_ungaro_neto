@@ -21,18 +21,18 @@ Abra o endereço mostrado no terminal, normalmente `http://127.0.0.1:4321/`. A e
 4. Envie para a branch `main` ou execute o workflow **Publicar Biblioteca no GitHub Pages** na aba Actions.
 5. O workflow instala as dependências, gera o HTML, verifica links/conteúdo/SEO/ausência de PDFs e publica somente `dist/`.
 
-O workflow usa o domínio e a subpasta retornados por `actions/configure-pages`. Assim, os mesmos arquivos funcionam em `usuario.github.io/repositorio/`, em `usuario.github.io/` e com domínio personalizado configurado no Pages. O domínio definitivo não está inventado nos arquivos. Em desenvolvimento, os metadados usam localhost; no build do GitHub, usam o endereço real retornado pelo Pages.
+O workflow usa o domínio e a subpasta retornados por `actions/configure-pages`. O build local também usa, por padrão, `https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/`. Os valores de produção ficam em `config/site.mjs`, com suporte a domínio personalizado por variáveis. `npm run dev` usa localhost e base `/` para desenvolvimento, sem alterar a configuração de produção.
 
 Para conferir manualmente um endereço antes do deploy:
 
 ```powershell
-$env:SITE_URL = 'https://SEU-USUARIO.github.io'
-$env:BASE_PATH = '/SEU-REPOSITORIO'
 npm run build
 npm run preview
 ```
 
-Não preencha essas variáveis com exemplos ao publicar. O workflow obtém os valores reais automaticamente. Caso sua branch principal tenha outro nome, ajuste `branches: [main]` no workflow.
+Abra o endereço mostrado pelo preview com o caminho `/biblioteca_do_autor_francisco_ungaro_neto/`. Para outro domínio, defina `SITE_URL` somente com a origem e `BASE_PATH` com a subpasta (ou `/`). O workflow obtém os valores reais automaticamente.
+
+O relatório [SEO técnico e indexação V1](../reports/SEO_TECNICO_INDEXACAO_V1.md) contém os endereços de cadastro, sitemaps e orientações para verificar as contas dos buscadores.
 
 ## Manutenção
 

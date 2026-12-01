@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-01T22:38:28.541Z",
+  "timestamp": "2026-12-01T23:06:39.379Z",
   "origin": "http://localhost:4321",
   "base": "/",
   "pages": 16,
   "localLinks": 518,
-  "files": 111,
+  "files": 123,
   "privateFilesInBuild": 0,
   "authorizedSamplePdfs": 2,
   "checks": [

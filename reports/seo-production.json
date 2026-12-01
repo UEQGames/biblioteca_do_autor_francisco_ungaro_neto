@@ -1,0 +1,166 @@
+{
+  "checkedAt": "2026-12-01T23:06:08.535Z",
+  "origin": "https://ueqgames.github.io",
+  "base": "/biblioteca_do_autor_francisco_ungaro_neto",
+  "mode": "production-build-over-local-http",
+  "pages": [
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/404.html",
+      "status": 200,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/404.html",
+      "title": "Página não encontrada | Page not found",
+      "description": "Volte à Biblioteca do Autor. Return to the Author's Library.",
+      "htmlLang": "pt-BR",
+      "indexable": false
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/about/",
+      "status": 200,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/about/",
+      "title": "About the Author | Francisco Ungaro Neto",
+      "description": "Francisco Ungaro Neto writes fiction with a strong sense of emotional, physical, and psychological immersion.",
+      "htmlLang": "en",
+      "indexable": true
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/",
+      "status": 200,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/",
+      "title": "Books | Francisco Ungaro Neto",
+      "description": "From unsettling to enchanting, find the story that sparks your curiosity.",
+      "htmlLang": "en",
+      "indexable": true
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/root-of-flesh/",
+      "status": 200,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/root-of-flesh/",
+      "title": "Root of Flesh | Francisco Ungaro Neto",
+      "description": "Something is changing in an apartment complex. Its residents find an inexplicable calm, but Rafael suspects that this harmony conceals a terrifying transformation.",
+      "htmlLang": "en",
+      "indexable": true
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/the-little-foxs-mystery/",
+      "status": 200,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/the-little-foxs-mystery/",
+      "title": "The Little Fox's Mystery | Francisco Ungaro Neto",
+      "description": "Follow Little Fox and his friends through a mysterious forest, where 27 coloring scenes reveal an adventure full of discoveries.",
+      "htmlLang": "en",
+      "indexable": true
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/throne-among-lies/",
+      "status": 200,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/books/throne-among-lies/",
+      "title": "Throne Among Lies | Francisco Ungaro Neto",
+      "description": "A princess must embody perfection. A prince must defend an alliance. And an entire kingdom depends on truths no one wants to confront.",
+      "htmlLang": "en",
+      "indexable": true
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/contact/",
+      "status": 200,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/contact/",
+      "title": "Contact | Francisco Ungaro Neto",
+      "description": "To contact Francisco Ungaro Neto, write to the email address below.",
+      "htmlLang": "en",
+      "indexable": true
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/",
+      "status": 200,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/en/",
+      "title": "Author's Library | Francisco Ungaro Neto",
+      "description": "From horror and dark fantasy to children's visual adventure: stories to experience from within.",
+      "htmlLang": "en",
+      "indexable": true
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/",
+      "status": 200,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/",
+      "title": "Francisco Ungaro Neto | Biblioteca do Autor",
+      "description": "Um autor. Muitos universos. Descubra as obras de Francisco Ungaro Neto em português e inglês. Explore the author's books in Portuguese and English.",
+      "htmlLang": "pt-BR",
+      "indexable": true
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/contato/",
+      "status": 200,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/contato/",
+      "title": "Contato | Francisco Ungaro Neto",
+      "description": "Para entrar em contato com Francisco Ungaro Neto, escreva para o e-mail abaixo.",
+      "htmlLang": "pt-BR",
+      "indexable": true
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/",
+      "status": 200,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/",
+      "title": "Biblioteca do Autor | Francisco Ungaro Neto",
+      "description": "Do horror e da fantasia sombria à aventura visual infantil, histórias para serem vividas por dentro.",
+      "htmlLang": "pt-BR",
+      "indexable": true
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/",
+      "status": 200,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/",
+      "title": "Livros | Francisco Ungaro Neto",
+      "description": "Do inquietante ao encantado, encontre a história que desperta sua curiosidade.",
+      "htmlLang": "pt-BR",
+      "indexable": true
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/o-misterio-do-raposinho/",
+      "status": 200,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/o-misterio-do-raposinho/",
+      "title": "O Mistério do Raposinho | Francisco Ungaro Neto",
+      "description": "Acompanhe o Raposinho e seus amigos em uma floresta misteriosa, onde 27 desenhos para colorir revelam uma aventura cheia de descobertas.",
+      "htmlLang": "pt-BR",
+      "indexable": true
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/raiz-da-carne/",
+      "status": 200,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/raiz-da-carne/",
+      "title": "Raiz da Carne | Francisco Ungaro Neto",
+      "description": "Um condomínio começa a mudar. Seus moradores encontram uma tranquilidade inexplicável, mas Rafael percebe que essa harmonia pode esconder uma transformação aterradora.",
+      "htmlLang": "pt-BR",
+      "indexable": true
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/trono-entre-mentiras/",
+      "status": 200,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/livros/trono-entre-mentiras/",
+      "title": "Trono Entre Mentiras | Francisco Ungaro Neto",
+      "description": "Uma princesa deve representar a perfeição. Um príncipe precisa defender uma aliança. E um reino inteiro depende de verdades que ninguém deseja confrontar.",
+      "htmlLang": "pt-BR",
+      "indexable": true
+    },
+    {
+      "url": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/sobre/",
+      "status": 200,
+      "canonical": "https://ueqgames.github.io/biblioteca_do_autor_francisco_ungaro_neto/pt-br/sobre/",
+      "title": "Sobre o Autor | Francisco Ungaro Neto",
+      "description": "Francisco Ungaro Neto escreve ficção de forte imersão emocional, corporal e psíquica.",
+      "htmlLang": "pt-BR",
+      "indexable": true
+    }
+  ],
+  "checks": [
+    "15 URLs indexáveis e 404 excluída",
+    "Sitemap index + urlset, XML e hreflang em acordo com HTML",
+    "Canonical próprio sem query, sem redirects em URLs canônicas",
+    "Hreflang autorreferente e recíproco, x-default equivalente",
+    "Títulos/descrições únicos e metadados PT/EN",
+    "JSON-LD com tipos, IDs, idioma e referências consistentes; sem atributos inventados",
+    "Hierarquia de títulos e presença de alt",
+    "8 imagens sociais HTTP 200, JPEG 1200×630",
+    "robots sem bloqueios globais",
+    "HTTP 200 em URLs indexáveis e 404 real em rota inexistente"
+  ],
+  "warnings": [],
+  "status": "passed"
+}

@@ -57,7 +57,7 @@ try {
     assert.equal(await page.locator('html').getAttribute('data-theme'), 'theme-library');
     assert.equal(await page.locator('.scene-library').count(),1);
     assert.equal(await page.locator('.scene-root').count(),0);
-    assert.ok((await page.locator('meta[property="og:image"]').getAttribute('content')).endsWith('/brand/library-social.jpg'));
+    assert.ok((await page.locator('meta[property="og:image"]').getAttribute('content')).endsWith(`/social/library-${path.startsWith('/pt-br/') ? 'pt' : 'en'}.jpg`));
     for (const width of [320,390,1440]) {
       await page.setViewportSize({ width,height:900 });
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
