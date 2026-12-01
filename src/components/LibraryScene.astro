@@ -1,0 +1,17 @@
+---
+const colors = ['#30404c', '#584333', '#2a3e42', '#544738', '#343c51', '#5b4733'];
+---
+<svg class="library-shelves" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMin slice" fill="none" aria-hidden="true">
+  <defs><linearGradient id="shelf-light"><stop stop-color="#1b232b"/><stop offset=".5" stop-color="#776043"/><stop offset="1" stop-color="#17212a"/></linearGradient></defs>
+  {[0, 1].map(side => <g transform={side ? 'translate(1600 0) scale(-1 1)' : undefined}>
+    <path d="M20 0h260v920H20V0Z" fill="#0c141d" stroke="#8d7144" stroke-opacity=".4"/>
+    {[140, 350, 560, 770].map((y, row) => <g>
+      {Array.from({ length: 8 }, (_, i) => <g transform={`translate(${35 + i * 29} ${y})`}>
+        <rect width={22 + i % 3} height={130 + ((i + row) % 4) * 12} y={-(130 + ((i + row) % 4) * 12)} rx="2" fill={colors[(i + row) % colors.length]} stroke="#a58650" stroke-opacity=".3"/>
+        <path d="M4-15h15M4-23h15M4-100h15M4-107h15" stroke="#d9bd80" stroke-opacity=".45"/>
+      </g>)}
+      <rect x="20" y={y + 5} width="260" height="12" fill="url(#shelf-light)"/>
+    </g>)}
+    <path d="M13 0v920m274-920v920M30 950h230" stroke="#c1a168" stroke-opacity=".35"/>
+  </g>)}
+</svg>

@@ -1,0 +1,103 @@
+{
+  "language": [
+    {
+      "path": "/pt-br/",
+      "indicator": "PT-BR",
+      "switched": true
+    },
+    {
+      "path": "/en/",
+      "indicator": "EN",
+      "switched": true
+    },
+    {
+      "path": "/pt-br/livros/o-misterio-do-raposinho/",
+      "indicator": "PT-BR",
+      "switched": true
+    },
+    {
+      "path": "/en/books/the-little-foxs-mystery/",
+      "indicator": "EN",
+      "switched": true
+    }
+  ],
+  "scrolling": [
+    {
+      "page": "raiz-da-carne",
+      "widths": [
+        390,
+        1440,
+        1920
+      ],
+      "stable": true
+    },
+    {
+      "page": "trono-entre-mentiras",
+      "widths": [
+        390,
+        1440,
+        1920
+      ],
+      "stable": true
+    },
+    {
+      "page": "o-misterio-do-raposinho",
+      "widths": [
+        390,
+        1440,
+        1920
+      ],
+      "stable": true
+    },
+    {
+      "page": "root-of-flesh",
+      "widths": [
+        390,
+        1440,
+        1920
+      ],
+      "stable": true
+    },
+    {
+      "page": "throne-among-lies",
+      "widths": [
+        390,
+        1440,
+        1920
+      ],
+      "stable": true
+    },
+    {
+      "page": "the-little-foxs-mystery",
+      "widths": [
+        390,
+        1440,
+        1920
+      ],
+      "stable": true
+    }
+  ],
+  "institutional": [
+    {
+      "path": "/pt-br/sobre/",
+      "theme": "theme-library",
+      "accessibility": "passed"
+    },
+    {
+      "path": "/pt-br/contato/",
+      "theme": "theme-library",
+      "accessibility": "passed"
+    },
+    {
+      "path": "/en/about/",
+      "theme": "theme-library",
+      "accessibility": "passed"
+    },
+    {
+      "path": "/en/contact/",
+      "theme": "theme-library",
+      "accessibility": "passed"
+    }
+  ],
+  "status": "passed"
+}

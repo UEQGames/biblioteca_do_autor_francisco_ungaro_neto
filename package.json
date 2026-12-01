@@ -1,0 +1,28 @@
+{
+  "name": "biblioteca-do-autor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/astro.mjs dev --host 127.0.0.1",
+    "build": "node scripts/astro.mjs build && node scripts/verify-build.mjs",
+    "preview": "node scripts/astro.mjs preview --host 127.0.0.1",
+    "assets": "node scripts/prepare-assets.mjs",
+    "check": "node scripts/verify-build.mjs",
+    "test:browser": "node scripts/browser-check.mjs"
+  },
+  "dependencies": {
+    "@fontsource/bree-serif": "^5.3.0",
+    "@fontsource/cinzel": "^5.3.0",
+    "@fontsource/cinzel-decorative": "^5.3.0",
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/nunito-sans": "^5.3.0",
+    "astro": "^7.4.14",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "linkedom": "^0.18.15"
+  }
+}

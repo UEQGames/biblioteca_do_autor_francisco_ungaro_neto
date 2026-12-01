@@ -1,0 +1,12 @@
+node_modules/
+.npm-cache/
+dist/
+.astro/
+reports/screenshots/
+.env
+.env.*
+*.pdf
+!public/assets/samples/raposinho-amostra-3-paginas-pt.pdf
+!public/assets/samples/raposinho-amostra-3-paginas-en.pdf
+*.zip
+*-source.png

@@ -1,0 +1,45 @@
+{
+  "biography": [
+    "pt",
+    "en"
+  ],
+  "contact": [
+    "pt",
+    "en"
+  ],
+  "excerpts": [
+    {
+      "book": "raiz-da-carne",
+      "lang": "pt",
+      "count": 2
+    },
+    {
+      "book": "trono-entre-mentiras",
+      "lang": "pt",
+      "count": 2
+    },
+    {
+      "book": "raiz-da-carne",
+      "lang": "en",
+      "count": 2
+    },
+    {
+      "book": "trono-entre-mentiras",
+      "lang": "en",
+      "count": 2
+    }
+  ],
+  "coloring": [
+    {
+      "lang": "pt",
+      "pages": 3,
+      "downloadVerified": true
+    },
+    {
+      "lang": "en",
+      "pages": 3,
+      "downloadVerified": true
+    }
+  ],
+  "status": "passed"
+}

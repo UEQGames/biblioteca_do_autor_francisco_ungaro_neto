@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import Ornament from '../components/Ornament.astro';
+import { home } from '../content/library';
+---
+<Base entry title="Francisco Ungaro Neto | Biblioteca do Autor" description="Um autor. Muitos universos. Descubra as obras de Francisco Ungaro Neto em português e inglês. Explore the author's books in Portuguese and English." alternate={home('en')} theme="theme-throne">
+  <section class="entry-content"><p class="eyebrow">Biblioteca do Autor · Author's Library</p><Ornament /><h1>Um autor.<br /><em>Muitos universos.</em></h1><p class="entry-english" lang="en">One author. Many worlds.</p><div class="entry-actions"><a class="button primary" href={home('pt')} lang="pt-BR">Entrar em português</a><a class="button secondary" href={home('en')} lang="en">Explore in English</a></div><p class="muted">Português & English</p></section>
+</Base>

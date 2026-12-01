@@ -1,0 +1,13 @@
+---
+import { asset, type Lang, books } from '../content/library';
+const { book, lang, hero = false, eager = hero } = Astro.props as { book: typeof books[number]; lang: Lang; hero?: boolean; eager?: boolean };
+const cover = book[lang].cover.replace(/\.jpg$/, '');
+---
+<div class:list={['book-cover', { 'hero-cover': hero }]}>
+  {hero && <div class="book-spine" aria-hidden="true"><span>{book[lang].title}</span><small>Francisco Ungaro Neto</small></div>}
+  <picture>
+    <source type="image/avif" srcset={`${asset(`covers/${cover}-320.avif`)} 320w, ${asset(`covers/${cover}-640.avif`)} 640w`} sizes={hero ? '(max-width: 700px) 52vw, 320px' : '(max-width: 700px) 120px, 160px'} />
+    <source type="image/webp" srcset={`${asset(`covers/${cover}-320.webp`)} 320w, ${asset(`covers/${cover}-640.webp`)} 640w`} sizes={hero ? '(max-width: 700px) 52vw, 320px' : '(max-width: 700px) 120px, 160px'} />
+    <img src={asset(`covers/${book[lang].cover}`)} alt={`${book[lang].title} — Francisco Ungaro Neto`} width="640" height="960" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} decoding="async" />
+  </picture>
+</div>

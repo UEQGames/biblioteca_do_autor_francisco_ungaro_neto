@@ -1,0 +1,27 @@
+{
+  "authorizationDate": "2026-12-01",
+  "pdfs": [
+    {
+      "path": "assets/samples/raposinho-amostra-3-paginas-pt.pdf",
+      "pages": 3,
+      "sourcePages": [
+        4,
+        9,
+        13
+      ],
+      "sha256": "466cd76d13cf6ccde692bbea8efe2df8533fc7fe26bcd853dfe385f354f5f7b8",
+      "bytes": 3148463
+    },
+    {
+      "path": "assets/samples/raposinho-amostra-3-paginas-en.pdf",
+      "pages": 3,
+      "sourcePages": [
+        4,
+        9,
+        13
+      ],
+      "sha256": "1a9dbd8b81690bfd0fda0a38817bb18be9f007f94c972c91d524b3377b01eb9a",
+      "bytes": 3148460
+    }
+  ]
+}

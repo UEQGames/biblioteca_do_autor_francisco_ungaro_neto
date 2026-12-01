@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import Ornament from '../components/Ornament.astro';
+import { home } from '../content/library';
+---
+<Base title="Página não encontrada | Page not found" description="Volte à Biblioteca do Autor. Return to the Author's Library." theme="theme-throne" noindex entry>
+  <section class="prose-page section"><p class="eyebrow">404 · Página não encontrada / Page not found</p><h1>Esta página ainda não faz parte da história.</h1><Ornament /><p lang="en">This page is not part of the story yet.</p><div class="entry-actions"><a class="button primary" href={home('pt')}>Voltar à biblioteca</a><a class="button secondary" href={home('en')} lang="en">Back to the library</a></div></section>
+</Base>

@@ -1,0 +1,24 @@
+---
+import samples from '../content/amostras_autorizadas.json';
+import { asset, type Lang, type BookKey } from '../content/library';
+import Icon from './Icon.astro';
+import Ornament from './Ornament.astro';
+const { lang, bookId } = Astro.props as { lang: Lang; bookId: BookKey };
+const data = samples.books[bookId][lang];
+const illustrated = 'gallery' in data;
+const copy = lang === 'pt' ? {
+  label:'Uma primeira descoberta', title:illustrated ? 'Três páginas para imaginar e colorir' : 'Entre na história',
+  introduction:illustrated ? 'Uma pequena prévia da aventura do Raposinho. Abra cada ilustração para observar os detalhes ou baixe as três páginas para colorir.' : 'Dois recortes para conhecer a atmosfera e a voz do livro, selecionados sem revelar grandes reviravoltas.',
+  expand:'Abrir trecho', from:'Do capítulo', download:'Baixar as três páginas para colorir', format:'PDF · 3 páginas · A4', enlarge:'Ampliar ilustração', credit:'Seleção autorizada pelo autor. Os trechos pertencem à edição apresentada nesta página.'
+} : {
+  label:'A first discovery', title:illustrated ? 'Three pages to imagine and color' : 'Step into the story',
+  introduction:illustrated ? "A small preview of Little Fox's adventure. Open each illustration to explore the details, or download the three coloring pages." : "Two passages to introduce the book's atmosphere and voice, selected without revealing major twists.",
+  expand:'Open excerpt', from:'From the chapter', download:'Download the three coloring pages', format:'PDF · 3 pages · A4', enlarge:'Enlarge illustration', credit:'Selection authorized by the author. The passages come from the edition shown on this page.'
+};
+---
+<section class:list={['samples-section', 'section', { 'illustrated-samples': illustrated }]} id="sample" aria-labelledby="sample-heading">
+  <div class="section-heading"><Ornament /><p class="eyebrow">{copy.label}</p><h2 id="sample-heading">{copy.title}</h2><p>{copy.introduction}</p></div>
+  {'excerpts' in data && <div class="excerpt-list">{data.excerpts.map(excerpt => <details class="excerpt-card"><summary><Icon name="book" /><span><strong>{excerpt.title}</strong><small>{copy.from} “{excerpt.chapter}”</small></span><span class="excerpt-toggle" aria-hidden="true">+</span></summary><blockquote class="excerpt-content">{excerpt.paragraphs.map(paragraph => <p>{paragraph}</p>)}</blockquote></details>)}</div>}
+  {'gallery' in data && <><div class="sample-gallery">{data.gallery.map(page => <figure><a href={asset(page.image)} target="_blank" rel="noopener noreferrer" aria-label={`${copy.enlarge}: ${page.title[lang]}`}><picture><source type="image/webp" srcset={`${asset(page.small)} 400w, ${asset(page.large)} 1000w`} sizes="(max-width: 700px) 88vw, 360px" /><img src={asset(page.image)} alt={page.alt[lang]} width={page.width} height={page.height} loading="lazy" decoding="async" /></picture></a><figcaption>{page.title[lang]}</figcaption></figure>)}</div><div class="sample-download"><a class="button primary" href={asset(data.download)} download><Icon name="book" />{copy.download}</a><p>{copy.format}</p></div></>}
+  {!illustrated && <p class="sample-credit">{copy.credit}</p>}
+</section>

@@ -1,0 +1,166 @@
+{
+  "version": "1.0",
+  "author": "Francisco Ungaro Neto",
+  "books": {
+    "raiz-da-carne": {
+      "pt": {
+        "title": "Raiz da Carne",
+        "subtitle": "",
+        "genre": "Horror psicológico · Horror corporal",
+        "hook": "E se a paz exigisse que você deixasse de ser você?",
+        "short": "Um condomínio começa a mudar. Seus moradores encontram uma tranquilidade inexplicável, mas Rafael percebe que essa harmonia pode esconder uma transformação aterradora.",
+        "blurb": "Às vezes, o horror não chega para destruir. Chega para oferecer alívio.\n\nRafael está cansado. Do trabalho, das cobranças, da convivência sufocante e de um cotidiano em que até o silêncio parece exigir explicações.\n\nNo condomínio onde mora, pequenas mudanças começam a romper a rotina. Uma árvore parece exercer uma influência impossível sobre o ambiente. Os moradores se tornam mais tranquilos. Desentendimentos perdem a força. O sofrimento cotidiano começa a ceder espaço a uma harmonia quase perfeita.\n\nMas há algo profundamente errado nessa paz.\n\nEnquanto o fenômeno se espalha e os corpos começam a revelar sinais de uma transformação inexplicável, Rafael precisa confrontar uma possibilidade assustadora: talvez aquilo que está acontecendo não queira destruir ninguém. Talvez queira reunir todos em algo maior.\n\nRaiz da Carne é um romance de horror psicológico e corporal sobre identidade, pertencimento e o preço de uma felicidade que pode apagar tudo aquilo que nos torna indivíduos.",
+        "buy": "https://clubedeautores.com.br/livro/raiz-da-carne",
+        "cover": "CAPA_RAIZ_DA_CARNE.jpg",
+        "slug": "raiz-da-carne"
+      },
+      "en": {
+        "title": "Root of Flesh",
+        "genre": "Psychological horror · Body horror",
+        "hook": "What if the peace you longed for meant giving up who you are?",
+        "short": "Something is changing in an apartment complex. Its residents find an inexplicable calm, but Rafael suspects that this harmony conceals a terrifying transformation.",
+        "blurb": "Sometimes horror doesn't come to destroy. It comes to offer relief.\n\nRafael is exhausted. By work, by expectations, by the suffocating demands of everyday life, and by a world where even silence seems to require an explanation.\n\nThen something begins to change in his apartment complex.\n\nAn ordinary tree seems to exert an impossible influence over its surroundings. Neighbors grow calmer. Arguments lose their edge. The exhausting friction of daily life begins to dissolve into an almost perfect harmony.\n\nBut something is terribly wrong with this newfound peace.\n\nAs the phenomenon spreads and human bodies begin to show signs of an inexplicable transformation, Rafael faces a disturbing possibility: whatever is happening may not be trying to destroy anyone.\n\nIt may be trying to make everyone part of something greater.\n\nRoot of Flesh is a work of psychological and body horror about identity, belonging, and the terrifying price of a happiness that asks us to surrender ourselves.",
+        "buy": "https://clubedeautores.com.br/livro/root-of-flesh",
+        "cover": "CAPA_ROOT_OF_FLESH.jpg",
+        "slug": "root-of-flesh"
+      },
+      "theme": "theme-root",
+      "themes_pt": [
+        "Identidade",
+        "Pertencimento",
+        "Corpo",
+        "Coletividade",
+        "Sofrimento",
+        "Natureza e urbanização"
+      ],
+      "themes_en": [
+        "Identity",
+        "Belonging",
+        "The body",
+        "Collective consciousness",
+        "Suffering",
+        "Nature and urbanization"
+      ],
+      "expect_pt": [
+        "Horror de desenvolvimento gradual",
+        "Transformação corporal e psicológica",
+        "Atmosfera opressiva",
+        "Ambiguidade moral"
+      ],
+      "expect_en": [
+        "Slow-building horror",
+        "Physical and psychological transformation",
+        "Oppressive atmosphere",
+        "Moral ambiguity"
+      ],
+      "audience_pt": "Leitores adultos interessados em horror atmosférico, inquietação psicológica e ficção especulativa.",
+      "audience_en": "Adult readers drawn to atmospheric horror, psychological unease, and speculative fiction."
+    },
+    "trono-entre-mentiras": {
+      "pt": {
+        "title": "Trono Entre Mentiras",
+        "genre": "Fantasia sombria · Intriga política",
+        "hook": "Em um reino onde tudo é feito por amor, até a crueldade precisa parecer misericórdia.",
+        "short": "Uma princesa deve representar a perfeição. Um príncipe precisa defender uma aliança. E um reino inteiro depende de verdades que ninguém deseja confrontar.",
+        "blurb": "Em um reino onde a luz representa a verdade, ninguém quer enxergar o que ela esconde.\n\nA princesa Lirene foi criada para ser o símbolo perfeito de um reino. Diante do povo, deve sorrir, obedecer e suportar os ritos sagrados do Luar, mesmo quando a bênção deixa marcas que ninguém deseja reconhecer.\n\nCom a chegada do príncipe Kael, de Orvyn, uma aliança política promete assegurar o futuro do reino. Mas, por trás das cerimônias grandiosas, dos discursos de fé e das promessas de união, interesses conflitantes determinam o destino de pessoas que raramente podem escolher por si mesmas.\n\nEnquanto Lirene começa a questionar o papel que lhe foi imposto, Kael descobre que fazer o que parece necessário nem sempre significa fazer o que é justo.\n\nEm uma corte onde o sofrimento pode ser chamado de sacrifício e a obediência confundida com virtude, a verdade se torna a mais perigosa das ameaças.\n\nTrono Entre Mentiras é uma fantasia sombria sobre poder, fé, manipulação e o preço humano das histórias que uma sociedade escolhe contar sobre si mesma.",
+        "buy": "https://clubedeautores.com.br/livro/trono-entre-mentiras",
+        "cover": "CAPA_TRONO_ENTRE_MENTIRAS_F.jpg",
+        "slug": "trono-entre-mentiras"
+      },
+      "en": {
+        "title": "Throne Among Lies",
+        "genre": "Dark fantasy · Political intrigue",
+        "hook": "In a kingdom where everything is done for love, even cruelty must look like mercy.",
+        "short": "A princess must embody perfection. A prince must defend an alliance. And an entire kingdom depends on truths no one wants to confront.",
+        "blurb": "In a kingdom where light stands for truth, no one wants to see what it conceals.\n\nPrincess Lirene has spent her life being shaped into the perfect symbol of her kingdom. Before her people, she must smile, obey, and endure the sacred rites of Moonlight—even when its blessings leave wounds no one is willing to acknowledge.\n\nThe arrival of Prince Kael of Orvyn promises a political alliance that could secure the kingdom's future. Yet behind magnificent ceremonies, declarations of faith, and promises of unity lies a web of competing interests that will determine the fate of people who have little power to choose for themselves.\n\nAs Lirene begins to question the role imposed upon her, Kael discovers that doing what seems necessary is not always the same as doing what is right.\n\nIn a court where suffering can be praised as sacrifice and obedience mistaken for virtue, the truth may be the greatest threat of all.\n\nThrone Among Lies is a dark fantasy novel about power, faith, manipulation, and the human cost of the stories a society chooses to believe.",
+        "buy": "https://clubedeautores.com.br/livro/a-throne-among-lies-2",
+        "cover": "CAPA_TRONO_ENTRE_MENTIRAS_E.jpg",
+        "slug": "throne-among-lies"
+      },
+      "theme": "theme-throne",
+      "themes_pt": [
+        "Verdade e narrativa",
+        "Poder",
+        "Religião",
+        "Identidade",
+        "Violência institucional",
+        "Responsabilidade moral",
+        "Afeto e lealdade"
+      ],
+      "themes_en": [
+        "Truth and narrative",
+        "Power",
+        "Religion",
+        "Identity",
+        "Institutional violence",
+        "Moral responsibility",
+        "Affection and loyalty"
+      ],
+      "expect_pt": [
+        "Fantasia política",
+        "Personagens moralmente complexos",
+        "Manipulação religiosa",
+        "Drama de corte"
+      ],
+      "expect_en": [
+        "Political fantasy",
+        "Morally complex characters",
+        "Religious manipulation",
+        "Court drama"
+      ],
+      "audience_pt": "Leitores de fantasia sombria centrada em personagens, política, fé e dilemas morais.",
+      "audience_en": "Readers of character-driven dark fantasy exploring politics, faith, and moral dilemmas."
+    },
+    "o-misterio-do-raposinho": {
+      "pt": {
+        "title": "O Mistério do Raposinho",
+        "genre": "Livro infantil de colorir · Aventura visual",
+        "hook": "Toda pista tem uma cor.",
+        "short": "Acompanhe o Raposinho e seus amigos em uma floresta misteriosa, onde 27 desenhos para colorir revelam uma aventura cheia de descobertas.",
+        "blurb": "Toda pista tem uma cor. E toda imagem conta um pedacinho da história!\n\nDurante uma aventura pela floresta, um pequeno Raposinho encontra pistas curiosas: folhas em formato de coração e estrela, uma árvore misteriosa e um portal que esconde um mundo inesperado.\n\nDo outro lado, uma floresta parece estar adormecida. O riacho perdeu sua força, e algo precisa ser descoberto!\n\nCom a ajuda da Coelhinha e do Ouriçinho, o Raposinho embarca em uma jornada de amizade, exploração e pequenas descobertas.\n\nEm 27 cenas para colorir, a história se desenvolve por meio das imagens, sem precisar de diálogos. A cada página, uma nova pista convida a criança a observar, imaginar e dar vida à aventura com suas próprias cores.\n\nMais do que um livro de colorir: uma história para descobrir, página por página.",
+        "buy": "https://clubedeautores.com.br/livro/o-misterio-do-raposinho",
+        "cover": "O_MISTERIO_DO_RAPOSINHO_CAPA_FRENTE_SITE.jpg",
+        "slug": "o-misterio-do-raposinho"
+      },
+      "en": {
+        "title": "The Little Fox's Mystery",
+        "genre": "Children's coloring book · Visual adventure",
+        "hook": "Every clue has a color.",
+        "short": "Follow Little Fox and his friends through a mysterious forest, where 27 coloring scenes reveal an adventure full of discoveries.",
+        "blurb": "Every clue has a color. Every picture tells part of the story!\n\nWhile exploring the forest, Little Fox discovers some unusual clues: heart-shaped and star-shaped leaves, a mysterious tree, and a hidden portal leading to an unexpected world.\n\nBeyond the portal lies a forest that seems to be fast asleep. Its stream has slowed to a trickle, and something isn't right.\n\nWith the help of Bunny and Hedgehog, Little Fox sets off on an adventure filled with friendship, exploration, and discovery.\n\nAcross 27 coloring scenes, the story unfolds entirely through pictures, with no dialogue needed. Every page offers another clue, inviting children to observe, imagine, and bring the adventure to life with their own colors.\n\nMore than a coloring book. A story waiting to be discovered, one picture at a time.",
+        "buy": "https://clubedeautores.com.br/livro/the-little-fox-s-mystery",
+        "cover": "THE_LITTLE_FOXS_MYSTERY_CAPA_FRENTE_SITE.jpg",
+        "slug": "the-little-foxs-mystery"
+      },
+      "theme": "theme-fox",
+      "themes_pt": [
+        "Curiosidade",
+        "Amizade",
+        "Natureza",
+        "Mistério",
+        "Criatividade"
+      ],
+      "themes_en": [
+        "Curiosity",
+        "Friendship",
+        "Nature",
+        "Mystery",
+        "Creativity"
+      ],
+      "expect_pt": [
+        "27 cenas para colorir",
+        "Uma história contada por imagens",
+        "Mistério leve e acolhedor",
+        "Amizade e descoberta"
+      ],
+      "expect_en": [
+        "27 coloring scenes",
+        "A story told through pictures",
+        "A gentle mystery",
+        "Friendship and discovery"
+      ],
+      "audience_pt": "Famílias, crianças, educadores e interessados em narrativa visual com atividades de colorir.",
+      "audience_en": "Families, children, educators, and readers seeking visual storytelling through coloring."
+    }
+  }
+}

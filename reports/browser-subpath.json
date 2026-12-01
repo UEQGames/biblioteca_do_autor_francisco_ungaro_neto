@@ -1,0 +1,109 @@
+{
+  "themes": [
+    "root",
+    "throne",
+    "fox"
+  ],
+  "widths": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "accessibility": [
+    {
+      "page": "home-root",
+      "violations": []
+    },
+    {
+      "page": "home-throne",
+      "violations": []
+    },
+    {
+      "page": "home-fox",
+      "violations": []
+    },
+    {
+      "page": "home-root-mobile",
+      "violations": []
+    },
+    {
+      "page": "home-throne-mobile",
+      "violations": []
+    },
+    {
+      "page": "home-fox-mobile",
+      "violations": []
+    },
+    {
+      "page": "raiz-da-carne",
+      "violations": []
+    },
+    {
+      "page": "trono-entre-mentiras",
+      "violations": []
+    },
+    {
+      "page": "o-misterio-do-raposinho",
+      "violations": []
+    },
+    {
+      "page": "pt-br-livros",
+      "violations": []
+    },
+    {
+      "page": "pt-br-sobre",
+      "violations": []
+    },
+    {
+      "page": "pt-br-contato",
+      "violations": []
+    },
+    {
+      "page": "root-of-flesh",
+      "violations": []
+    },
+    {
+      "page": "throne-among-lies",
+      "violations": []
+    },
+    {
+      "page": "the-little-foxs-mystery",
+      "violations": []
+    },
+    {
+      "page": "en-books",
+      "violations": []
+    },
+    {
+      "page": "en-about",
+      "violations": []
+    },
+    {
+      "page": "en-contact",
+      "violations": []
+    },
+    {
+      "page": "entrada",
+      "violations": []
+    },
+    {
+      "page": "404",
+      "violations": []
+    }
+  ],
+  "checks": [
+    "Carrossel manual, teclado, idioma e estado após recarregamento",
+    "Gesto de toque horizontal",
+    "Seis páginas individuais e alternância equivalente",
+    "Entrada, catálogo, autor, contato e 404",
+    "Sem cortes horizontais em desktop e mobile",
+    "Movimento reduzido",
+    "Conteúdo e navegação sem JavaScript",
+    "Nenhum erro JavaScript ou recurso local ausente"
+  ],
+  "status": "passed",
+  "errors": [],
+  "broken": [],
+  "base": "/biblioteca"
+}

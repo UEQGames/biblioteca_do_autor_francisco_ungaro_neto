@@ -1,0 +1,11 @@
+import { defineConfig } from 'astro/config';
+
+// configure-pages supplies the actual origin and base path, including custom domains.
+export default defineConfig({
+  output: 'static',
+  site: process.env.SITE_URL || 'http://localhost:4321',
+  base: process.env.BASE_PATH || '/',
+  trailingSlash: 'always',
+  build: { format: 'directory' },
+  devToolbar: { enabled: false },
+});

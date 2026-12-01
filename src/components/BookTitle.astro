@@ -1,0 +1,8 @@
+---
+const { title, theme, heading = 'h1' } = Astro.props;
+const Tag = heading;
+let first = ''; let second = '';
+if (theme === 'theme-throne') { const marker = title.includes('Entre') ? 'Entre ' : 'Among '; const index = title.indexOf(marker); first = title.slice(0, index + marker.length - 1); second = title.slice(index + marker.length); }
+if (theme === 'theme-fox') { const index = title.includes('Raposinho') ? title.indexOf('Raposinho') : title.indexOf('Mystery'); first = title.slice(0, index).trim(); second = title.slice(index); }
+---
+<Tag class:list={['display-title', theme]}>{first ? <><span class="title-line first-line">{first}</span>{' '}<span class="title-line last-line">{second}</span></> : title}</Tag>

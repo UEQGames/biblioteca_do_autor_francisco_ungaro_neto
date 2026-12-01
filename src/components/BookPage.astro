@@ -1,0 +1,52 @@
+---
+import { books, ui, extra, asset, type Lang } from '../content/library';
+import Cover from './Cover.astro';
+import BookCards from './BookCards.astro';
+import Ornament from './Ornament.astro';
+import BookTitle from './BookTitle.astro';
+import Icon from './Icon.astro';
+import Frame from './Frame.astro';
+import BookSamples from './BookSamples.astro';
+const { lang, book } = Astro.props as { lang: Lang; book: typeof books[number] };
+const edition = book[lang]; const t = ui[lang]; const e = extra[lang];
+const topics = lang === 'pt' ? book.themes_pt : book.themes_en;
+const expectations = lang === 'pt' ? book.expect_pt : book.expect_en;
+const symbols = book.theme === 'theme-root' ? ['fingerprint', 'users', 'roots', 'users', 'heart', 'leaf'] : book.theme === 'theme-throne' ? ['scale', 'crown', 'moon', 'mask', 'rose', 'scale', 'knot'] : ['search', 'paw', 'leaf', 'question', 'palette'];
+const paragraphs = edition.blurb.split('\n\n');
+const ending = paragraphs[paragraphs.length - 1];
+const prefix = `${edition.title} ${lang === 'pt' ? 'é' : 'is'} `;
+const summary = ending.startsWith(prefix) ? ending.slice(prefix.length) : ending;
+const beyondIntro = summary.charAt(0).toUpperCase() + summary.slice(1);
+const sampleLabel = book.theme === 'theme-fox' ? (lang === 'pt' ? 'Ver páginas para colorir' : 'Preview coloring pages') : (lang === 'pt' ? 'Ler trechos do livro' : 'Read book excerpts');
+---
+<article class="book-page illustrated-book">
+  <section class="book-hero section">
+    <div class="cover-stage"><div class="cover-halo" aria-hidden="true"></div><Cover book={book} lang={lang} hero /><div class="cover-plinth" aria-hidden="true"></div></div>
+    <div class="hero-copy">
+      <p class="eyebrow genre-ribbon">{edition.genre}</p>
+      {book.theme === 'theme-throne' && <div class="title-crest" aria-hidden="true"><span></span><Icon name="crown" /><span></span></div>}
+      <BookTitle title={edition.title} theme={book.theme} />
+      <div class="title-ornament"><Ornament /></div>
+      <p class="hero-hook">{book.theme === 'theme-fox' && <Icon name="paw" />}{edition.hook}</p>
+      <p class="hero-short">{edition.short}</p>
+      <div class="hero-actions"><a class="button primary" href="#synopsis"><Icon name="book" />{t.discover}</a><a class="button secondary" href={edition.buy} target="_blank" rel="noopener noreferrer" aria-label={`${t.buy} — ${t.outbound} (${e.edition})`}><Icon name="cart" />{t.buy}</a><a class="sample-hero-link" href="#sample">{sampleLabel}</a></div>
+      <p class="outbound-note">{t.outbound} · {e.edition}</p>
+    </div>
+  </section>
+  <section class="beyond section">
+    <div class="section-heading"><Ornament /><h2>{t.beyond}</h2><p class="beyond-intro">{beyondIntro}</p></div>
+    <ul class="theme-topics">{topics.map((topic, i) => <li><span class="topic-symbol"><Icon name={symbols[i]} /></span><span class="topic-name">{topic}</span></li>)}</ul>
+  </section>
+  <section class="reading-section section" id="synopsis">
+    <div class="synopsis-panel parchment-panel"><Frame kind={book.theme.replace('theme-', '')} /><h2>{t.synopsis}</h2><div class="synopsis-copy">{paragraphs.map(paragraph => <p>{paragraph}</p>)}</div></div>
+    <div class:list={['story-art', book.theme]} aria-hidden="true">
+      {book.theme === 'theme-throne' && <img class="royal-portrait" src={asset('art/royal-portrait-v2.webp')} alt="" width="720" height="480" loading="lazy" decoding="async" />}
+      {book.theme === 'theme-fox' && <><div class="portal-halo"></div><img class="fox-character" src={asset('art/fox-character-v2.webp')} alt="" width="480" height="640" loading="lazy" decoding="async" /></>}
+      {book.theme === 'theme-root' && <><blockquote>{paragraphs[0]}</blockquote><svg class="shadow-figure" viewBox="0 0 220 430" fill="none"><path d="M73 77c0-41 67-43 68 0 1 16-4 26-10 33l5 17 34 15c19 9 24 38 26 63l16 215H9l12-215c2-25 8-54 27-63l32-15 6-17c-8-10-13-19-13-33Z" fill="#100b09"/><path d="m79 125 31 28 28-28M31 194l20 112m132-112-17 112M110 153l-9 267" stroke="#a04d2d" stroke-opacity=".35" stroke-width="2"/></svg></>}
+    </div>
+    <aside class="expect-panel parchment-panel"><Frame kind={book.theme.replace('theme-', '')} /><h2>{t.expect}</h2><ul>{expectations.map(item => <li><span class="check-mark" aria-hidden="true">✓</span>{item}</li>)}</ul><Ornament small /><h3>{e.audience}</h3><p>{lang === 'pt' ? book.audience_pt : book.audience_en}</p><a class="sample-status" href="#sample"><Icon name="book" />{sampleLabel}</a></aside>
+  </section>
+  <BookSamples lang={lang} bookId={book.id} />
+  <section class="purchase-section section"><Ornament /><p class="eyebrow">{e.edition}</p><h2>{edition.title}</h2><p>{e.shopNote}</p><a class="button primary" href={edition.buy} target="_blank" rel="noopener noreferrer" aria-label={`${t.buy} — ${t.outbound} (${e.edition})`}><Icon name="cart" />{t.buy}</a><p class="outbound-note">{t.outbound}</p></section>
+  <section class="section other-books"><div class="section-heading"><Ornament /><h2>{t.other}</h2></div><BookCards lang={lang} exclude={book.id} /></section>
+</article>

@@ -1,0 +1,12 @@
+---
+import { books, bookRoute, ui, asset, themeName, type Lang } from '../content/library';
+import Cover from './Cover.astro';
+const { lang, exclude } = Astro.props as { lang: Lang; exclude?: string };
+---
+<div class="book-grid">
+  {books.filter(book => book.id !== exclude).map(book => <article class:list={['book-card', book.theme]}>
+    <img class="card-scenery" src={asset(`art/${themeName(book)}-v2-800.webp`)} alt="" width="800" height="1100" loading="lazy" decoding="async" />
+    <a href={bookRoute(lang, book)} class="cover-link" tabindex="-1" aria-hidden="true"><Cover book={book} lang={lang} /></a>
+    <div class="card-copy"><p class="eyebrow">{book[lang].genre}</p><h3><a href={bookRoute(lang, book)}>{book[lang].title}</a></h3><p class="card-hook">{book[lang].hook}</p><a class="text-link" href={bookRoute(lang, book)}>{ui[lang].details}</a></div>
+  </article>)}
+</div>

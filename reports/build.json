@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-12-01T21:58:06.272Z",
+  "origin": "http://localhost:4321",
+  "base": "/",
+  "pages": 16,
+  "localLinks": 518,
+  "files": 111,
+  "privateFilesInBuild": 0,
+  "authorizedSamplePdfs": 2,
+  "checks": [
+    "Links e recursos internos",
+    "Rotas das seis edições",
+    "Sinopses fiéis ao JSON",
+    "CTAs de compra por edição",
+    "Canonical e hreflang",
+    "Open Graph e Twitter",
+    "JSON-LD sem metadados inventados",
+    "Sitemap e robots",
+    "Exclusão dos PDFs privados",
+    "Somente dois PDFs derivados com três páginas, verificados por SHA-256",
+    "Trechos autorizados nas quatro edições dos romances",
+    "Biografia e e-mail público autorizados"
+  ]
+}
