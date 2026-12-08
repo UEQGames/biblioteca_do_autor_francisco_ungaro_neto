@@ -10,28 +10,21 @@ import '@fontsource/cinzel/latin-600.css';
 import '@fontsource/bree-serif/latin-400.css';
 import '../styles/global.css';
 import '../styles/illustrated.css';
-import '../styles/readability.css';
-import '../styles/refinement.css';
 import { ui, extra, home, route, base, asset, author, type Lang } from '../content/library';
-import { alternates, graph, socialPath } from '../content/seo';
 import Mark from '../components/Mark.astro';
 import Icon from '../components/Icon.astro';
 import LibraryScene from '../components/LibraryScene.astro';
 const { lang = 'pt', title, description, theme = 'theme-root', alternate, active = '', image, schema, entry = false, noindex = false, bookPage = false } = Astro.props;
 const l = lang as Lang;
 const institutional = theme === 'theme-library';
-const socialImage = image || socialPath(l);
+const socialImage = image || asset(institutional ? 'brand/library-social.jpg' : `art/${theme.replace('theme-', '')}-v2-social.jpg`);
 const languageLabel = l === 'pt' ? 'Idioma atual: PT-BR. Mudar para inglês' : 'Current language: EN. Switch to Portuguese';
 const t = ui[l]; const e = extra[l];
 const origin = Astro.site || new URL('http://localhost:4321');
 const absolute = (path: string) => new URL(path, origin).href;
-const canonical = absolute(noindex ? base+'/404.html' : Astro.url.pathname);
+const canonical = absolute(Astro.url.pathname);
 const ptPath = l === 'pt' ? Astro.url.pathname : alternate;
 const enPath = l === 'en' ? Astro.url.pathname : alternate;
-const alternateLinks = noindex ? [] : alternates(Astro.url.pathname);
-const structured = noindex ? undefined : schema || graph({ origin, path:Astro.url.pathname, lang:l, title, description, kind:entry ? 'entry' : 'home' });
-const googleVerification = import.meta.env.GOOGLE_SITE_VERIFICATION;
-const bingVerification = import.meta.env.BING_SITE_VERIFICATION;
 ---
 <!doctype html>
 <html lang={entry ? 'pt-BR' : l === 'pt' ? 'pt-BR' : 'en'} data-theme={theme}>
@@ -39,20 +32,15 @@ const bingVerification = import.meta.env.BING_SITE_VERIFICATION;
     <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
     <script is:inline>document.documentElement.classList.add('js');</script>
     <title>{title}</title><meta name="description" content={description} />
-    {googleVerification && <meta name="google-site-verification" content={googleVerification} />}
-    {bingVerification && <meta name="msvalidate.01" content={bingVerification} />}
     {noindex && <meta name="robots" content="noindex,follow" />}
     <link rel="canonical" href={canonical} />
-    {alternateLinks.map(alt => <link rel="alternate" hreflang={alt.lang} href={absolute(alt.path)} />)}
-    <link rel="sitemap" type="application/xml" href={absolute(base+'/sitemap-index.xml')} />
+    {!noindex && <><link rel="alternate" hreflang="pt-BR" href={absolute(entry ? home('pt') : ptPath)} /><link rel="alternate" hreflang="en" href={absolute(entry ? home('en') : enPath)} /><link rel="alternate" hreflang="x-default" href={absolute(base + '/')} /></>}
     <link rel="icon" type="image/svg+xml" href={asset(`favicon-${theme.replace('theme-', '')}.svg`)} />
     <meta name="theme-color" content={institutional ? '#101b25' : theme === 'theme-fox' ? '#21442C' : theme === 'theme-throne' ? '#10192B' : '#241B19'} />
     <meta property="og:type" content="website" /><meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:url" content={canonical} /><meta property="og:image" content={absolute(socialImage)} /><meta property="og:image:alt" content={title} /><meta property="og:locale" content={l === 'pt' ? 'pt_BR' : 'en_US'} />
-    <meta property="og:site_name" content="Francisco Ungaro Neto — Biblioteca do Autor" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:type" content="image/jpeg" /><meta property="og:locale:alternate" content={l === 'pt' ? 'en_US' : 'pt_BR'} />
     <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content={title} /><meta name="twitter:description" content={description} /><meta name="twitter:image" content={absolute(socialImage)} />
-    <meta name="twitter:image:alt" content={title} />
     {!institutional && <><link rel="preload" as="image" href={asset(`art/${theme.replace('theme-', '')}-v2-1600.webp`)} media="(min-width: 701px)" /><link rel="preload" as="image" href={asset(`art/${theme.replace('theme-', '')}-v2-800.webp`)} media="(max-width: 700px)" /></>}
-    {structured && <script type="application/ld+json" set:html={JSON.stringify(structured).replace(/</g, '\\u003c')} />}
+    {schema && <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />}
   </head>
   <body class:list={[theme, { 'entry-page': entry, 'illustrated-page': bookPage }]} style={`--scene-root: url('${asset('art/root-v2-1600.webp')}'); --scene-throne: url('${asset('art/throne-v2-1600.webp')}'); --scene-fox: url('${asset('art/fox-v2-1600.webp')}'); --scene-root-mobile: url('${asset('art/root-v2-800.webp')}'); --scene-throne-mobile: url('${asset('art/throne-v2-800.webp')}'); --scene-fox-mobile: url('${asset('art/fox-v2-800.webp')}'); --paper-image: url('${asset('art/parchment-v2.webp')}')`}>
     <a class="skip-link" href="#main">{e.skip}</a>
@@ -67,21 +55,6 @@ const bingVerification = import.meta.env.BING_SITE_VERIFICATION;
       </nav><a class="language-switch" href={alternate || home(l === 'pt' ? 'en' : 'pt')} hreflang={l === 'pt' ? 'en' : 'pt-BR'} lang={l === 'pt' ? 'pt-BR' : 'en'} aria-label={languageLabel} title={l === 'pt' ? 'Mudar para inglês' : 'Switch to Portuguese'} data-language-switch><Icon name="globe" /> {l === 'pt' ? 'PT-BR' : 'EN'}</a></>}
     </div></header>
     <main id="main"><slot /></main>
-    <footer class="site-footer"><div><a href={home(l)}>{author}</a><p>{t.tagline}</p></div><small>{e.rights}</small><div class="footer-languages"><a href={entry ? home('pt') : ptPath || home('pt')} lang="pt-BR" data-footer-lang="pt">Português</a><span aria-hidden="true">/</span><a href={entry ? home('en') : enPath || home('en')} lang="en" data-footer-lang="en">English</a></div></footer>
-    <script>
-      // Progressive enhancement: sections remain readable without JS or an observer.
-      const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-      if (!motion.matches && 'IntersectionObserver' in window) {
-        const reveal = new IntersectionObserver(entries => {
-          entries.forEach(entry => {
-            if (!entry.isIntersecting) return;
-            entry.target.classList.add('section-arrived');
-            reveal.unobserve(entry.target);
-          });
-        }, { threshold: 0.08 });
-        document.querySelectorAll('.catalog-section,.author-strip,.samples-section,.purchase-section,.other-books').forEach(section => reveal.observe(section));
-        motion.addEventListener?.('change', event => { if (event.matches) reveal.disconnect(); });
-      }
-    </script>
+    <footer class="site-footer"><div><a href={home(l)}>{author}</a><p>{t.tagline}</p></div><small>{e.rights}</small><div class="footer-languages" style="flex-wrap:wrap;align-items:center"><a href="https://linktr.ee/franciscoungaro.criador" target="_blank" rel="noopener noreferrer" aria-label={l === 'pt' ? 'Conheça todos os projetos de Francisco Ungaro Neto (abre em nova aba)' : 'Explore all Francisco Ungaro Neto projects (opens in a new tab)'}>{l === 'pt' ? 'Todos os meus projetos' : 'All my projects'}</a><span aria-hidden="true">/</span><a href={entry ? home('pt') : ptPath || home('pt')} lang="pt-BR" data-footer-lang="pt">Português</a><span aria-hidden="true">/</span><a href={entry ? home('en') : enPath || home('en')} lang="en" data-footer-lang="en">English</a></div></footer>
   </body>
 </html>
